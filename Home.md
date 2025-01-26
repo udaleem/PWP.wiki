@@ -241,6 +241,7 @@ A sample client that interacts with the simpleLibAPI could be a **React-based li
 ---
 
 ## Use of AI
+I used ChatGPT for assistance in sentence structuring. I provided ChatGPT resources, and my thoughts and got assistance in writing. 
 
 ---
 
