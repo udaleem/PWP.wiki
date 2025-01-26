@@ -171,7 +171,22 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: ## Client Application
+
+The **Client Application** is a web-based interface that enables users to interact with the functionalities of the LMS API. It leverages at least three API resources using JavaScript for asynchronous HTTP requests. The application offers the following features:
+
+### 1. **Book Search and Borrowing Interface**
+- **Search Books:** Users can search for books by title, author, or genre.  
+- **Borrow Books:** Users can borrow available books, triggering updates in the borrow records.  
+- **View Borrow History:** Users can view their borrowing history, including due dates.  
+
+### 2. **User Management Interface (For Librarians)**
+- **Add or Remove Books:** Librarians can update the library's book catalog.  
+- **Manage Users:** Librarians can register new users and manage existing user data.  
+
+### 3. **Notifications**
+- **Overdue Alerts:** The interface displays alerts for overdue books, pulled from the auxiliary service.  
+
 
 
 
