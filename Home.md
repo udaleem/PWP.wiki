@@ -60,7 +60,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: The Library Management System (LMS) Web API is a carefully designed tool aimed at helping small libraries manage their resources efficiently. Its primary purpose is to facilitate the organization of books, user interactions, and borrowing activities. Key functionalities include searching for available books, managing borrowing and returns, and keeping track of user accounts.
+:pencil2: 
+The Library Management System (LMS) Web API is a carefully designed tool aimed at helping small libraries manage their resources efficiently. Its primary purpose is to facilitate the organization of books, user interactions, and borrowing activities. Key functionalities include searching for available books, managing borrowing and returns, and keeping track of user accounts.
 
 The API operates as one part of a broader system that also includes a client application for user interactions and optional auxiliary services for automating certain processes, such as overdue book notifications. Following REST principles and Resource-Oriented Architecture (ROA), the LMS API is structured to ensure ease of integration, modularity, and scalability, aligning with modern best practices in API development.
 
@@ -91,7 +92,8 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: ### API Design and Key Resources  
+:pencil2: 
+### API Design and Key Resources  
 
 The **Library Management System (LMS) Web API** consists of five core resources. These resources manage the essential operations of a library system while maintaining modularity and adhering to REST principles. The main concepts and their relations are described below:
 
@@ -171,7 +173,8 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: ## Client Application
+:pencil2: 
+## Client Application
 
 The **Client Application** is a web-based interface that enables users to interact with the functionalities of the LMS API. It leverages at least three API resources using JavaScript for asynchronous HTTP requests. The application offers the following features:
 
