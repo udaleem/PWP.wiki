@@ -208,7 +208,35 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: ## Related Work
+
+### simpleLibAPI
+
+An example of an API that resembles the functionality provided by the proposed Library Management System (LMS) API is the **simpleLibAPI**. This API is designed to manage library resources, such as books and authors, efficiently. It provides a variety of endpoints to perform CRUD operations for managing library data.
+
+#### Functionality
+The simpleLibAPI offers the following features:
+- **Book Management**: Add, update, delete, and retrieve information about books.
+- **Author Management**: Manage author details, including creating, updating, and deleting author profiles.
+- **Search Capabilities**: Search for books and authors using query parameters.
+
+#### API Classification
+The simpleLibAPI falls under the **CRUD REST** category. This classification is based on the following factors:
+- **RESTful Principles**: The API adheres to REST principles, using HTTP methods (GET, POST, PUT, DELETE) to perform operations on resources.
+- **Resource-Based Design**: Resources such as `books` and `authors` are exposed through meaningful URIs (e.g., `/books` and `/authors`).
+- **Stateless Communication**: Each request contains all the necessary information for processing, making the interactions stateless.
+
+However, the API does not include hypermedia-driven features (HATEOAS), which would qualify it as pure REST. As such, it is classified as CRUD REST rather than hypermedia-driven REST.
+
+#### Example Client
+A sample client that interacts with the simpleLibAPI could be a **React-based library management dashboard**. This client utilizes the API's endpoints for the following functionalities:
+- Search for books by title, genre, or author.
+- View detailed information about books and authors.
+- Manage the library catalog by adding, updating, or removing resources.
+
+#### References
+- [simpleLibAPI Repository](https://github.com/BassemGhoniem/simpleLibAPI)
+
 
 ---
 
