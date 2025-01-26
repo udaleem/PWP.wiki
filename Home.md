@@ -91,7 +91,69 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: ### API Design and Key Resources  
+
+The **Library Management System (LMS) Web API** consists of five core resources. These resources manage the essential operations of a library system while maintaining modularity and adhering to REST principles. The main concepts and their relations are described below:
+
+#### 1. **Books Resource**  
+- **Attributes:**  
+  - `Title`  
+  - `Author`  
+  - `Year of Publication`  
+  - `ISBN`  
+  - `Genre`  
+  - `Availability Status`  
+- **Functionality:**  
+  - `GET /books`: Retrieve a list of all books or search by title, author, or genre.  
+  - `POST /books`: Add a new book to the library.  
+  - `PUT /books/{id}`: Update the details of an existing book.  
+  - `DELETE /books/{id}`: Remove a book from the library's catalog.  
+
+#### 2. **Users Resource**  
+- **Attributes:**  
+  - `User ID`  
+  - `Name`  
+  - `Department`  
+  - `Email`  
+- **Functionality:**  
+  - `GET /users`: Retrieve a list of all users.  
+  - `POST /users`: Register a new user.  
+  - `PUT /users/{id}`: Update user information.  
+  - `DELETE /users/{id}`: Remove a user from the system.  
+
+#### 3. **Borrow Records Resource**  
+- **Attributes:**  
+  - `Borrow Date`  
+  - `Return Date`  
+  - `Due Date`  
+  - `Book ID`  
+  - `User ID`  
+- **Functionality:**  
+  - `GET /borrow-records`: Retrieve borrow records, filter by user or book.  
+  - `POST /borrow-records`: Create a new borrow record (i.e., a user borrows a book).  
+  - `PUT /borrow-records/{id}`: Update the return date when a book is returned.  
+
+#### 4. **Overdue Notifications Resource (Auxiliary Service)**  
+- **Attributes:**  
+  - `Notification ID`  
+  - `User ID`  
+  - `Book ID`  
+  - `Due Date`  
+  - `Notification Status`  
+- **Functionality:**  
+  - `GET /overdue-notifications`: Fetch records of overdue notifications.  
+  - `POST /overdue-notifications`: Send a new notification for overdue books.  
+
+#### 5. **Authentication Resource**  
+- **Attributes:**  
+  - `User ID`  
+  - `Password`  
+  - `Access Token`  
+- **Functionality:**  
+  - `POST /auth/login`: User login and token generation.  
+  - `POST /auth/logout`: Invalidate the user's session.  
+
+
 
 ---
 
